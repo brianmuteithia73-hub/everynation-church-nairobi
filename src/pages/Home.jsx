@@ -10,23 +10,16 @@ const Home = () => {
       id: 1,
       title: 'Sunday Service',
       date: 'Every Sunday',
-      time: '9:00 AM & 11:00 AM',
+      time: '3:30 PM to 6:00 PM',
       description: 'Join us for worship and the Word'
     },
     {
       id: 2,
       title: 'Equip Thursday',
       date: 'This Thursday',
-      time: '6:00 PM',
+      time: '5:00 PM',
       description: 'Leadership training and discipleship'
     },
-    {
-      id: 3,
-      title: 'Youth Night',
-      date: 'Next Friday',
-      time: '7:00 PM',
-      description: 'Special event for youth and young adults'
-    }
   ];
 
   return (
@@ -37,7 +30,7 @@ const Home = () => {
           <div className="hero-content">
             <h1>Welcome to Every Nation Church Nairobi</h1>
             <p className="hero-subtitle">
-              A community where faith comes alive, relationships are built, and lives are transformed.
+              We exist to love and honour God, love people, make disciples who will in turn transform society.
             </p>
             <div className="hero-buttons">
               <Link to="/events" className="btn">
@@ -63,7 +56,7 @@ const Home = () => {
             <div className="info-card card">
               <FaCalendarAlt className="info-icon" />
               <h3>Weekly Services</h3>
-              <p>Sunday services at 9 AM & 11 AM. Wednesday Bible study at 6:30 PM.</p>
+              <p>Sunday services at 3:30 PM to 6:00 PM. Wednesday Bible study at 5:00 PM.</p>
             </div>
             <div className="info-card card">
               <FaPray className="info-icon" />

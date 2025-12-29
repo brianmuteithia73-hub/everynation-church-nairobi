@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/everynation-church-nairobi/static/css/main.b9c3acaa.css",
+    "main.js": "/everynation-church-nairobi/static/js/main.ea41bb52.js",
+    "index.html": "/everynation-church-nairobi/index.html",
+    "main.b9c3acaa.css.map": "/everynation-church-nairobi/static/css/main.b9c3acaa.css.map",
+    "main.ea41bb52.js.map": "/everynation-church-nairobi/static/js/main.ea41bb52.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b9c3acaa.css",
+    "static/js/main.ea41bb52.js"
+  ]
+}

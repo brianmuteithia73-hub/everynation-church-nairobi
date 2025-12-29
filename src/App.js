@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom'; // Change BrowserRouter to HashRouter
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -21,7 +21,7 @@ function App() {
   };
 
   return (
-    <Router>
+    <Router> {/* This is now HashRouter */}
       <div className="App">
         <div 
           className="background-container"
